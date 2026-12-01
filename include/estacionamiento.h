@@ -21,7 +21,7 @@
 
 // Cantidad de tipos de vehiculo del catalogo.
 // Tambien es la cantidad de filas de la matriz de cajones.
-const int NUM_TIPOS = 3;
+const int NUM_TIPOS = 4; //antes 3
 
 // Cantidad maxima de cajones que puede tener una zona.
 // Es la cantidad de columnas de la matriz de cajones.
@@ -69,7 +69,8 @@ struct Estacionamiento {
 const TipoVehiculo CATALOGO_INICIAL[NUM_TIPOS] = {
     {"SUV", 2},
     {"SEDAN", 2},
-    {"COMPACTO", 3}
+    {"COMPACTO", 3},
+    {"MOTO", 2} //linea nueva
 };
 
 // ---------- Funciones comunes (equipo) ----------
