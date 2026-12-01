@@ -17,7 +17,7 @@
 // IMPORTANTE: los modulos 2 y 3 usan tus funciones. Acuerda con ellos,
 // desde el inicio, como se llaman, que reciben y que devuelven.
 // =====================================================
-
+#include <iostream>
 #include <string>
 
 #include "utilerias.h"
@@ -97,4 +97,10 @@ Cajon* codigoACajon(Estacionamiento& est, const std::string& codigo) {
 
     int fila = tipo - est.tipos;
     return &est.cajones[fila][numero - 1];
+}
+void avisarCodigoInvalido(const Estacionamiento& est, const std::string& codigo) {
+    std::cout << "Rechazado: el codigo " << codigo
+              << " no es valido o el lote no existe." << std::endl;
+    std::cout << "Escribe el codigo como TIPO-NN, por ejemplo "
+              << armarCodigo(est, 0, 0) << "." << std::endl;
 }
