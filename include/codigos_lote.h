@@ -17,6 +17,7 @@
 // IMPORTANTE: los modulos 2 y 3 usan tus funciones. Acuerda con ellos,
 // desde el inicio, como se llaman, que reciben y que devuelven.
 // =====================================================
+
 #include <iostream>
 #include <string>
 
@@ -52,7 +53,12 @@
 //     // Si no hay guion, find devuelve std::string::npos.
 //
 // ---------- Escribe aqui tus funciones ----------
+
+// El numero de un lote siempre tiene 2 digitos: 01, 02, 03...
 const std::size_t DIGITOS_LOTE = 2;
+
+// Arma el codigo de un lote a partir de su fila y su columna.
+// Ejemplo: fila 0, columna 1 -> "SUV-02"
 std::string armarCodigo(const Estacionamiento& est, int fila, int columna) {
     std::string nombre = est.tipos[fila].nombre;
     int numero = columna + 1;
@@ -62,6 +68,9 @@ std::string armarCodigo(const Estacionamiento& est, int fila, int columna) {
     }
     return nombre + "-" + texto;
 }
+
+// Revisa que un texto solo tenga digitos (del 0 al 9).
+// Ejemplo: "02" -> true, "0A" -> false
 bool sonDigitos(const std::string& texto) {
     for (char c : texto) {
         if (c < '0' || c > '9') {
@@ -70,6 +79,10 @@ bool sonDigitos(const std::string& texto) {
     }
     return true;
 }
+
+// Convierte un codigo tecleado (por ejemplo "suv-02") en su cajon.
+// Devuelve un apuntador al cajon, o nullptr si el codigo no es valido
+// o el lote no existe.
 Cajon* codigoACajon(Estacionamiento& est, const std::string& codigo) {
     std::string texto = aMayusculas(codigo);
 
@@ -98,6 +111,9 @@ Cajon* codigoACajon(Estacionamiento& est, const std::string& codigo) {
     int fila = tipo - est.tipos;
     return &est.cajones[fila][numero - 1];
 }
+
+// Muestra el mensaje de rechazo cuando un codigo no es valido o su lote
+// no existe. El ejemplo se arma con el catalogo, sin escribir tipos a mano.
 void avisarCodigoInvalido(const Estacionamiento& est, const std::string& codigo) {
     std::cout << "Rechazado: el codigo " << codigo
               << " no es valido o el lote no existe." << std::endl;
