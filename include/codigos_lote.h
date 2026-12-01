@@ -22,6 +22,7 @@
 
 #include "utilerias.h"
 #include "estacionamiento.h"
+#include "catalogo.h"
 
 // ---------- Antes de programar, responde en tu receta ----------
 //
@@ -51,6 +52,7 @@
 //     // Si no hay guion, find devuelve std::string::npos.
 //
 // ---------- Escribe aqui tus funciones ----------
+const std::size_t DIGITOS_LOTE = 2;
 std::string armarCodigo(const Estacionamiento& est, int fila, int columna) {
     std::string nombre = est.tipos[fila].nombre;
     int numero = columna + 1;
@@ -67,4 +69,32 @@ bool sonDigitos(const std::string& texto) {
         }
     }
     return true;
+}
+Cajon* codigoACajon(Estacionamiento& est, const std::string& codigo) {
+    std::string texto = aMayusculas(codigo);
+
+    std::size_t guion = texto.find('-');
+    if (guion == std::string::npos) {
+        return nullptr;
+    }
+
+    std::string parteTipo = texto.substr(0, guion);
+    std::string parteNumero = texto.substr(guion + 1);
+
+    if (parteNumero.size() != DIGITOS_LOTE || !sonDigitos(parteNumero)) {
+        return nullptr;
+    }
+
+    TipoVehiculo* tipo = buscarTipo(est, parteTipo);
+    if (tipo == nullptr) {
+        return nullptr;
+    }
+
+    int numero = std::stoi(parteNumero);
+    if (numero < 1 || numero > tipo->capacidad) {
+        return nullptr;
+    }
+
+    int fila = tipo - est.tipos;
+    return &est.cajones[fila][numero - 1];
 }
