@@ -24,7 +24,27 @@ Mostrar tipos válidos: muestra los tipos validos de vehiculos, unicamente lo im
 Tu receta en pseudocódigo, escrita antes de programar.
 
 ```
-[Inserta aquí tu respuesta]
+INICIALIZAR CATALOGO(estacionamiento por referencia)
+  PARA cada posicion i de 0 a NUM_TIPOS - 1
+    copiar CATALOGO_INICIAL[i] (nombre y capacidad)
+      al tipo i del catalogo de estacionamiento
+  FIN PARA
+
+BUSCAR TIPO(estacionamiento por referencia, nombre) - apuntador a TipoVehiculo
+  nombreMayus = aMayusculas(nombre)
+  PARA cada posicion i de 0 a NUM_TIPOS - 1
+    SI el nombre del tipo i es igual a nombreMayus
+      DEVOLVER apuntador al tipo i
+    FIN SI
+  FIN PARA
+  DEVOLVER nullptr
+
+MOSTRAR TIPOS VALIDOS(estacionamiento por referencia constante)
+  imprimir "Tipos validos:"
+  PARA cada posicion i de 0 a NUM_TIPOS - 1
+    imprimir el nombre del tipo i
+  FIN PARA
+
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
