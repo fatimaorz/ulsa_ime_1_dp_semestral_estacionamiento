@@ -2,20 +2,22 @@
 
 **Nombre:** Regina Murillo Arellano 
 **Matrícula:** 26100 
-**Módulo:** [Inserta aquí tu respuesta]  
-**Archivo de código:** [Inserta aquí tu respuesta]
+**Módulo:** Catálogo de tipos  
+**Archivo de código:** catalogo.h
 
 ## 2. Propósito
 
 ¿Qué hace tu módulo y para qué le sirve a quien usa el programa?
 
-[Inserta aquí tu respuesta]
+Mi modulo se encarga de inicializar los tipos de vehiculos con el nombre y su capacidad, busca un tipo por nombre y muestra los tipos válidos. Esto le sirve a la persona que utiliza el programa para resgistrar la entrada, si el tipo de vehiculo es valido o en caso de no ser valido no puede entrar y se muestran las opciones disponibles
 
 ## 3. Entradas y salidas
 
 ¿Qué recibe tu módulo (parámetros y datos del teclado) y qué produce (lo que imprime o devuelve)?
 
-[Inserta aquí tu respuesta]
+Inicializa el catálogo: recibe estacionamiento y no devuelve nada
+Bucar un tipo: busca si el tipo de vehiculo esta y si no devuelve que no existe 
+Mostrar tipos válidos: muestra los tipos validos de vehiculos, unicamente lo imprime
 
 ## 4. Receta
 
