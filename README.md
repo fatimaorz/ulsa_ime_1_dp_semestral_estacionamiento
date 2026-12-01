@@ -15,7 +15,7 @@
 | 1 | 26100 | Regina Murillo Arellano | [reginamurilloa] | Catálogo de tipos |
 | 2 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Registro de entrada |
 | 3 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Registro de salida |
-| 4 | 26113 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Códigos de lote |
+| 4 | 26113 | Andrés Galindo Dávila | andresgalindod-rgb | Códigos de lote |
 | 5 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Mapa del estacionamiento |
 | 6 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Característica única |
 
