@@ -49,18 +49,23 @@ MOSTRAR TIPOS VALIDOS(estacionamiento por referencia constante)
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
 
-[Inserta aquí tu respuesta]
+Si, buscarTipo (aMayusculas) para cambiarlo a mayusculas y encontar el tipo de vehiculo, en caso de no encontrar devuele un apuntador nullptr.
+Corregi el pseudocódigo es ser más especifica con las funciones, buscar a buscarTipo para que fuera de manera más facil. 
+
 
 ## 5. Reflexión del semestre
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+Entendi de mejor manera como usar los apuntadores, actualizar la parte de estacionamiento.h para que el codigo y mi modulo, funcionaran de la mejor manera para que los demás modulos se pudieran desarrollar adecuadamente.
+
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+Si, me va a servir mucho ya que aprendi a diseñar programas, el trabajo en equipo, a realizar muchas cosas que no sabia hacer antes, realizar el pseudocódigo, que la comunicación es muy importante para que no se empalme el trabajo entre otras cosas. 
+Todo esto me va a servir como para el diseño de programas, el programar robots, entre otras cosas.
+
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+Dedicar más tiempo a mis trabajos, buscar compañeros más responsables, revisar detalladamente todo lo que tengo que implementar, ser cuidadosa con mi trabajo.
