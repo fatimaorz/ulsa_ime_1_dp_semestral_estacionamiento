@@ -51,3 +51,12 @@
 //     // Si no hay guion, find devuelve std::string::npos.
 //
 // ---------- Escribe aqui tus funciones ----------
+std::string armarCodigo(const Estacionamiento& est, int fila, int columna) {
+    std::string nombre = est.tipos[fila].nombre;
+    int numero = columna + 1;
+    std::string texto = std::to_string(numero);
+    if (numero < 10) {
+        texto = "0" + texto;
+    }
+    return nombre + "-" + texto;
+}
