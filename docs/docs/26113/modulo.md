@@ -22,7 +22,15 @@
 Tu receta en pseudocódigo, escrita antes de programar.
 
 ```
-[Inserta aquí tu respuesta]
+FUNCION armarCodigo(est, fila, columna)
+    nombre <- el nombre del tipo en la fila FILA del catalogo
+    numero <- columna + 1
+    texto  <- convertir numero a texto
+    SI numero es menor que 10 ENTONCES
+        texto <- "0" + texto
+    FIN SI
+    DEVOLVER nombre + "-" + texto
+FIN FUNCION
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
