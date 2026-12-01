@@ -61,5 +61,10 @@ std::string armarCodigo(const Estacionamiento& est, int fila, int columna) {
     return nombre + "-" + texto;
 }
 bool sonDigitos(const std::string& texto) {
-    ...
+    for (char c : texto) {
+        if (c < '0' || c > '9') {
+            return false;
+        }
+    }
+    return true;
 }
