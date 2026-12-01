@@ -2,7 +2,7 @@
 
 // =====================================================
 // MODULO 1: CATALOGO DE TIPOS
-// Responsable: [nombre y matricula]
+// Responsable: Regina Murillo Arellano, 26100
 //
 // Que hace:
 //   - Llena el catalogo del Estacionamiento a partir de CATALOGO_INICIAL.
@@ -47,3 +47,27 @@
 // mismo arreglo da cuantos elementos hay entre ellos.
 //
 // ---------- Escribe aqui tus funciones ----------
+
+
+void inicializarCatalogo(Estacionamiento& est) {
+    for (int i = 0; i < NUM_TIPOS; i++) {
+        est.tipos[i] = CATALOGO_INICIAL[i];
+    }
+}
+
+TipoVehiculo* buscarTipo(Estacionamiento& est, const std::string& nombre) {
+    std::string buscado = aMayusculas(nombre);
+    for (int i = 0; i < NUM_TIPOS; i++) {
+        if (est.tipos[i].nombre == buscado) {
+            return &est.tipos[i];
+        }
+    }
+    return nullptr;
+}
+
+void mostrarTipos(const Estacionamiento& est) {
+    std::cout << "Tipos validos:" << std::endl;
+    for (int i = 0; i < NUM_TIPOS; i++) {
+        std::cout << est.tipos[i].nombre << std::endl;
+    }
+}
