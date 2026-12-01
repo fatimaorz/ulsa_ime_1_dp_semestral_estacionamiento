@@ -31,6 +31,29 @@ FUNCION armarCodigo(est, fila, columna)
     FIN SI
     DEVOLVER nombre + "-" + texto
 FIN FUNCION
+
+
+FUNCION sonDigitos(texto)
+    PARA cada caracter c de texto
+        SI c no es un digito ENTONCES DEVOLVER falso
+    FIN PARA
+    DEVOLVER verdadero
+FIN FUNCION
+
+FUNCION codigoACajon(est, codigo)
+    codigo <- codigo en mayusculas
+    guion  <- posicion del "-" en codigo
+    SI no hay guion ENTONCES DEVOLVER nulo
+    parteTipo   <- lo que esta antes del guion
+    parteNumero <- lo que esta despues del guion
+    SI parteNumero no tiene 2 caracteres o no son puros digitos ENTONCES DEVOLVER nulo
+    tipo <- buscarTipo(est, parteTipo)
+    SI tipo es nulo ENTONCES DEVOLVER nulo
+    numero <- convertir parteNumero a entero
+    SI numero < 1 o numero > capacidad del tipo ENTONCES DEVOLVER nulo
+    fila <- tipo - est.tipos
+    DEVOLVER direccion del cajon [fila][numero - 1]
+FIN FUNCION
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
