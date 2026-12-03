@@ -3,7 +3,7 @@
 **Nombre:** Diego Serrano Martínez 
 **Matrícula:** 26248 
 **Módulo:** Modulo 6
-**Archivo de código:** [Inserta aquí tu respuesta]
+**Archivo de código:** "Caracteristicas.h"
 
 ## 2. Propósito
 
