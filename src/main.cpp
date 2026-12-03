@@ -11,6 +11,7 @@
 // Lean PROYECTO.md antes de escribir codigo.
 
 #include <iostream>
+#include <string>
 
 #include "utilerias.h"
 #include "estacionamiento.h"
@@ -22,6 +23,54 @@
 #include "caracteristica.h"
 
 int main() {
+    Estacionamiento est;
+    inicializarCatalogo(est);
+
+    // CONEXION 0 (equipo 1): validar el catalogo antes del menu
+    if (!validarCatalogo(est.tipos, NUM_TIPOS)) {
+        return 1;
+    }
+
+    const int OPCION_SALIR = 4;
+    int opcion = 0;
+    do {
+        std::cout << "\n1. Registrar entrada\n"
+                  << "2. Registrar salida\n"
+                  << "3. Mostrar mapa\n"
+                  << "4. Salir\n";
+        opcion = leerEntero("Opcion: ");                 // ADAPTAR: utilerias.h
+
+        switch (opcion) {
+            case 1: {
+                std::string tipo = leerTexto("Tipo de vehiculo: ");   // ADAPTAR
+                Cajon* cajon = registrarEntrada(est, tipo);
+                if (cajon != nullptr) {
+                    // CONEXION 1: no aplica al equipo 1
+                }
+                break;
+            }
+            case 2: {
+                std::string codigo = leerTexto("Codigo de lote: ");   // ADAPTAR
+                Cajon* cajon = registrarSalida(est, codigo);          // modulo 3
+                if (cajon != nullptr) {
+                    // CONEXION 2: no aplica al equipo 1
+                }
+                break;
+            }
+            case 3:
+                mostrarMapa(est);                                     // modulo 5
+                break;
+            case OPCION_SALIR:
+                // CONEXION 3: no aplica al equipo 1
+                std::cout << "Hasta luego." << std::endl;
+                break;
+            default:
+                std::cout << "Opcion no valida." << std::endl;
+        }
+    } while (opcion != OPCION_SALIR);
+
+    return 0;
+}
     // Todos los datos del programa viven en esta variable.
     // Se pasa por referencia a cada modulo. No usen variables globales.
     Estacionamiento est;
@@ -85,6 +134,3 @@ int main() {
     // Paso 11: ejecutar los pasos de la caracteristica unica del equipo.
     // Paso 12: teclear una opcion de menu inexistente (rechazo) y salir.
 
-    (void)est;  // Borren esta linea cuando usen est en el menu.
-    return 0;
-}
