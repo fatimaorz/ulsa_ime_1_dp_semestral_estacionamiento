@@ -128,3 +128,10 @@
                 errores++;
             }
         }
+
+        if (tipos[i].capacidad < 1 || tipos[i].capacidad > MAX_CAJONES) {
+            std::cout << "ERROR EN EL CATALOGO: la capacidad de " << tipos[i].nombre
+                      << " debe estar entre 1 y " << MAX_CAJONES << "." << std::endl;
+            errores++;
+        }
+    }
