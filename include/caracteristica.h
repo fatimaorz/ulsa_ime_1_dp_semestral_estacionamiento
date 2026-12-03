@@ -108,3 +108,14 @@
             std::cout << "ERROR EN EL CATALOGO: hay un tipo con nombre vacio." << std::endl;
             errores++;
         }
+
+
+
+        for (int k = 0; tipos[i].nombre[k] != '\0'; k++) {
+            if (!isupper(tipos[i].nombre[k])) {
+                std::cout << "ERROR EN EL CATALOGO: el nombre " << tipos[i].nombre
+                          << " solo debe tener letras mayusculas." << std::endl;
+                errores++;
+                break;
+            }
+        }
