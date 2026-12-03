@@ -99,3 +99,6 @@
 // 5. ¿Que muestra el reporte si no hay vehiculos?
 
 // ---------- Escriban aqui sus funciones ----------
+
+    bool validarCatalogo(const TipoVehiculo* tipos, int cantidad) {
+    int errores = 0;
