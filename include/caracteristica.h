@@ -135,3 +135,10 @@
             errores++;
         }
     }
+
+     if (errores > 0) {
+        std::cout << "El programa no puede iniciar. Corrija el catalogo en estacionamiento.h." << std::endl;
+        return false;
+    }
+    return true;
+}
