@@ -25,7 +25,10 @@
 
 Escriban las opciones del menú en el orden en que aparecen en el programa.
 
-[Inserta aquí tu respuesta]
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
 
 ## 4. Cómo compilar y ejecutar
 
@@ -51,6 +54,8 @@ Para ejecutar en Windows:
 
 Describan cada registro (`struct`) del proyecto: qué datos guarda, qué operaciones tiene y por qué. Incluyan los datos que agregaron a los registros del repositorio base y para qué los necesitaron.
 
+Tipos de Vehiculos: nombre, capacidad, buscarTipo, mostrarTipo, inicializarCatalogo
+
 [Inserta aquí tu respuesta]
 
 ## 6. Funciones compartidas
@@ -63,7 +68,8 @@ Escriban las funciones que usan varios módulos (por ejemplo, las del módulo 4)
 
 **¿Qué hace su característica y cómo se usa en el programa?**
 
-[Inserta aquí tu respuesta]
+Nuestra caracteristica se encarga de aceptar otro tipo de vehuiculo en este caso  MOTO, unicamente realizamos modificación en estacionamiento.h para agregar MOTO y modificar NUM_TIPOS para la capacidad. 
+En el programa se utiliza para agregar otro tipo de vehiculo, solo modificamos alli y no hay que modificar otras partes del codigo.
 
 **¿En qué archivos está su código y en qué punto de conexión de `main.cpp` se llama?**
 
@@ -71,7 +77,12 @@ Escriban las funciones que usan varios módulos (por ejemplo, las del módulo 4)
 
 **¿Qué cambió en el diseño para cumplir los requerimientos de su característica (registros, constantes, funciones)?** Los equipos 1 y 2 expliquen también qué líneas de `estacionamiento.h` cambiaron y por qué no tuvieron que tocar ningún módulo.
 
-[Inserta aquí tu respuesta]
+NUM_TIPOS pasó de 3 a 4, porque el catálogo ahora tiene un tipo más y la matriz de cajones necesita una fila más.
+Se agregó {"MOTO", 2} al final de CATALOGO_INICIAL, con capacidad 2.
+
+MAX_CAJONES se quedó en 3, porque ninguna capacidad del catálogo es mayor que 3 (SUV 2, SEDAN 2, COMPACTO 3, MOTO 2).
+
+No tuvimos que tocar ningún módulo porque el programa está generalizado: los ciclos recorren el catálogo con NUM_TIPOS y con la capacidad de cada tipo, y los tipos se buscan y comparan contra los nombres que guarda el catálogo, sin escribir nombres como "SUV" en el código. Por eso, al agregar MOTO al catálogo, la búsqueda, el mapa, la entrada y la salida lo reconocen sin cambios.
 
 **Pruebas de la característica.** El equipo 1 copia aquí la salida de sus dos pruebas con un catálogo inválido. Los demás equipos copian la salida de una corrida donde se vea su característica.
 
@@ -101,7 +112,7 @@ Enlace a la documentación de cada integrante.
 
 | Módulo | Documentación |
 | --- | --- |
-| 1 | [Inserta aquí tu respuesta] |
+| 1 | [docs/26100/modulo.md] |
 | 2 | [Inserta aquí tu respuesta] |
 | 3 | [Inserta aquí tu respuesta] |
 | 4 | [Inserta aquí tu respuesta] |
