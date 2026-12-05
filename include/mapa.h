@@ -2,7 +2,7 @@
 
 // =====================================================
 // MODULO 5: MAPA DEL ESTACIONAMIENTO
-// Responsable: [nombre y matricula]
+// Responsable: [Roberto Emiliano Velazquez Ibarra]
 //
 // Que hace:
 //   - Muestra la matriz de cajones: X para ocupado, . para libre y
@@ -40,3 +40,14 @@
 //     std::cout << std::right << std::setw(3) << 1;
 //
 // ---------- Escribe aqui tus funciones ----------
+const int ANCHO_TIPO = 12;
+const int ANCHO_CAJON = 3;
+
+
+void mostrarEncabezado() {
+    std::cout << "--- MAPA DEL ESTACIONAMIENTO ---" << std::endl;
+    std::cout << std::left << std::setw(ANCHO_TIPO) << "TIPO" << std::right;
+    for (int col = 0; col < MAX_CAJONES; col++) {
+        std::cout << std::setw(ANCHO_CAJON) << col + 1;
+    }
+    std::cout << std::endl;
