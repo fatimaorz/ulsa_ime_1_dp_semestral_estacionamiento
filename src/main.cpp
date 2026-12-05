@@ -26,42 +26,42 @@ int main() {
     Estacionamiento est;
     inicializarCatalogo(est);
 
-    // CONEXION 0 (equipo 1): validar el catalogo antes del menu
     if (!validarCatalogo(est.tipos, NUM_TIPOS)) {
         return 1;
     }
 
     const int OPCION_SALIR = 4;
     int opcion = 0;
+
     do {
         std::cout << "\n1. Registrar entrada\n"
                   << "2. Registrar salida\n"
                   << "3. Mostrar mapa\n"
                   << "4. Salir\n";
-        opcion = leerEntero("Opcion: ");                 // ADAPTAR: utilerias.h
+
+        opcion = leerEntero("Opcion: ");
 
         switch (opcion) {
             case 1: {
-                std::string tipo = leerTexto("Tipo de vehiculo: ");   // ADAPTAR
+                std::string tipo = leerCadena("Tipo de vehiculo: ");
                 Cajon* cajon = registrarEntrada(est, tipo);
                 if (cajon != nullptr) {
-                    // CONEXION 1: no aplica al equipo 1
+                    // CONEXION 1: caracteristica unica
                 }
                 break;
             }
             case 2: {
-                std::string codigo = leerTexto("Codigo de lote: ");   // ADAPTAR
-                Cajon* cajon = registrarSalida(est, codigo);          // modulo 3
+                std::string codigo = leerCadena("Codigo de lote: ");
+                Cajon* cajon = registrarSalida(est, codigo);
                 if (cajon != nullptr) {
-                    // CONEXION 2: no aplica al equipo 1
+                    // CONEXION 2: caracteristica unica
                 }
                 break;
             }
             case 3:
-                mostrarMapa(est);                                     // modulo 5
+                mostrarMapa(est);
                 break;
             case OPCION_SALIR:
-                // CONEXION 3: no aplica al equipo 1
                 std::cout << "Hasta luego." << std::endl;
                 break;
             default:
@@ -73,7 +73,6 @@ int main() {
 }
     // Todos los datos del programa viven en esta variable.
     // Se pasa por referencia a cada modulo. No usen variables globales.
-    Estacionamiento est;
 
     // TODO: llenen el catalogo con la funcion del modulo 1.
 
