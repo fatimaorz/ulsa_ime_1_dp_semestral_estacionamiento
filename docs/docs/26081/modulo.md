@@ -32,19 +32,29 @@ El modulo registra la entrada de un vehiculo al estacionamiento. Valida que el t
 Tu receta en pseudocódigo, escrita antes de programar.
 
 ```
+buscarCajonLibre(est, fila):
+    p   <- apuntador al primer cajon de la fila "fila"
+    fin <- p + capacidad del tipo de esa fila
+    MIENTRAS p < fin:
+        SI el cajon al que apunta p no esta ocupado:
+            DEVOLVER p
+        avanzar p al siguiente cajon
+    DEVOLVER nullptr                      (zona llena)
+
 registrarEntrada(est, tipoTexto):
     tipo <- buscarTipo(est, tipoTexto)
     SI tipo es nullptr:
-        mostrar "Tipo de vehiculo no valido" y los tipos validos
+        mostrar "Tipo de vehiculo no valido."
+        mostrar los tipos validos
         DEVOLVER nullptr
-    fila <- tipo - inicio del arreglo de tipos
+    fila <- tipo - inicio del arreglo de tipos      (resta de apuntadores)
     cajon <- buscarCajonLibre(est, fila)
     SI cajon es nullptr:
-        mostrar "Zona <tipo> llena. Entrada rechazada."
+        mostrar "Zona llena. Entrada rechazada."
         DEVOLVER nullptr
-    marcar el cajon como ocupado (a traves del apuntador)
-    columna <- cajon - inicio de la fila
-    mostrar el codigo armarCodigo(est, fila, columna)
+    marcar cajon como ocupado                       (a traves del apuntador)
+    columna <- cajon - inicio de la fila            (resta de apuntadores)
+    mostrar "Entrada registrada. Lote asignado: " + armarCodigo(est, fila, columna)
     DEVOLVER cajon
 ```
 
