@@ -79,39 +79,41 @@
 // Busca el primer cajon libre de la fila indicada, de izquierda a derecha.
 // Recibe: e (estacionamiento), fila (indice del tipo en el catalogo)
 // Devuelve: apuntador al cajon libre, o nullptr si la zona esta llena.
-Cajon* buscarCajonLibre(Estacionamiento* e, int fila) {
-    Cajon* p = e->cajones[fila];                 // ADAPTAR: nombre de la matriz
-    Cajon* fin = p + e->tipos[fila].capacidad;   // ADAPTAR: nombre del catalogo y del campo capacidad
+Cajon* buscarCajonLibre(Estacionamiento& est, int fila) {
+    Cajon* p = est.cajones[fila];
+    Cajon* fin = p + est.tipos[fila].capacidad;
+
     for (; p < fin; ++p) {
-        if (!p->ocupado) {                       // ADAPTAR: nombre del campo
+        if (!p->ocupado) {
             return p;
         }
     }
+
     return nullptr;
 }
 
-// Registra la entrada de un vehiculo.
-// Devuelve: el cajon ocupado, o nullptr si hubo rechazo.
-Cajon* registrarEntrada(Estacionamiento* e, const std::string& tipoTexto) {
-    int fila = buscarTipo(e, tipoTexto);         // ADAPTAR: funcion del modulo 1
-    if (fila < 0) {
+Cajon* registrarEntrada(Estacionamiento& est, const std::string& tipoTexto) {
+    TipoVehiculo* tipo = buscarTipo(est, tipoTexto);
+
+    if (tipo == nullptr) {
         std::cout << "Tipo de vehiculo no valido." << std::endl;
-        mostrarTiposValidos(e);                  // ADAPTAR: funcion del modulo 1
+        mostrarTipos(est);
         return nullptr;
     }
 
-    Cajon* cajon = buscarCajonLibre(e, fila);
+    int fila = tipo - est.tipos;
+    Cajon* cajon = buscarCajonLibre(est, fila);
+
     if (cajon == nullptr) {
         std::cout << "Zona llena. Entrada rechazada." << std::endl;
         return nullptr;
     }
 
-    cajon->ocupado = true;                       // se modifica el cajon real, no una copia
+    cajon->ocupado = true;
 
-    int columna = (int)(cajon - e->cajones[fila]);   // posicion dentro de la fila
-    // ADAPTAR: funcion del modulo 4 que arma el codigo a partir de fila y columna
+    int columna = static_cast<int>(cajon - est.cajones[fila]);
     std::cout << "Entrada registrada. Lote asignado: "
-              << armarCodigo(e, fila, columna) << std::endl;
+              << armarCodigo(est, fila, columna) << std::endl;
 
     return cajon;
 }
