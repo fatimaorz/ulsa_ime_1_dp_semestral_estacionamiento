@@ -137,23 +137,33 @@ Receta en pseudocódigo del programa principal: el menú y cómo se conecta con 
 main:
     est <- Estacionamiento
     inicializarCatalogo(est)
+
     SI validarCatalogo(est.tipos, NUM_TIPOS) es falso:
-        TERMINAR el programa                  (CONEXION 0, sin mostrar el menu)
+        TERMINAR el programa con codigo 1        (CONEXION 0, sin menu)
+
     REPETIR:
-        mostrar el menu (1 entrada, 2 salida, 3 mapa, 4 salir)
+        mostrar el menu:
+            1. Registrar entrada
+            2. Registrar salida
+            3. Mostrar mapa
+            4. Salir
         opcion <- leerEntero("Opcion: ")
+
         SEGUN opcion:
             1: tipo <- leerCadena("Tipo de vehiculo: ")
                cajon <- registrarEntrada(est, tipo)
-               SI cajon no es nullptr: (CONEXION 1, no aplica al equipo 1)
+               SI cajon no es nullptr:
+                   (CONEXION 1: aqui se conecta la caracteristica unica)
             2: codigo <- leerCadena("Codigo de lote: ")
                cajon <- registrarSalida(est, codigo)
-               SI cajon no es nullptr: (CONEXION 2, no aplica al equipo 1)
+               SI cajon no es nullptr:
+                   (CONEXION 2: aqui se conecta la caracteristica unica)
             3: mostrarMapa(est)
-            4: despedirse                     (CONEXION 3, no aplica al equipo 1)
-            otra: avisar "Opcion no valida" y volver al menu
+            4: mostrar "Hasta luego."
+            otra: mostrar "Opcion no valida."
     HASTA que opcion sea 4
-```
+
+    TERMINAR con codigo 0
 ```
 
 ## 10. Documentación individual
