@@ -51,3 +51,9 @@ void mostrarEncabezado() {
         std::cout << std::setw(ANCHO_CAJON) << col + 1;
     }
     std::cout << std::endl;
+    }
+
+void mostrarMapa(const Estacionamiento& est) {
+    mostrarEncabezado();
+    for (int fila = 0; fila < NUM_TIPOS; fila++) {
+        std::cout << std::left << std::setw(ANCHO_TIPO) << est.tipos[fila].nombre << std::right;
