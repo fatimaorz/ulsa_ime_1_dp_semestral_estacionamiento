@@ -67,5 +67,6 @@ for (int col = 0; col < MAX_CAJONES; col++) {
             std::cout << std::setw(ANCHO_CAJON) << simbolo;
         }
         std::cout << std::endl;
-
-        
+}
+    std::cout << std::endl << "X: ocupado   .: libre   -: no existe" << std::endl;
+}
