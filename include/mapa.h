@@ -57,3 +57,15 @@ void mostrarMapa(const Estacionamiento& est) {
     mostrarEncabezado();
     for (int fila = 0; fila < NUM_TIPOS; fila++) {
         std::cout << std::left << std::setw(ANCHO_TIPO) << est.tipos[fila].nombre << std::right;
+for (int col = 0; col < MAX_CAJONES; col++) {
+            char simbolo = '.';
+            if (col >= est.tipos[fila].capacidad) {
+                simbolo = '-';
+            } else if (est.cajones[fila][col].ocupado) {
+                simbolo = 'X';
+            }
+            std::cout << std::setw(ANCHO_CAJON) << simbolo;
+        }
+        std::cout << std::endl;
+
+        
