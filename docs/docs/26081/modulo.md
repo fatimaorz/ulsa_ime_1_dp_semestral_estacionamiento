@@ -3,7 +3,7 @@
 **Nombre:** Fatima Marisol Orozco Castro 
 **Matrícula:** 26081  
 **Módulo:** Registro de entrada  
-**Archivo de código:** include/entrada.h
+**Archivo de código:** [include/entrada.h](../../../include/entrada.h)
 
 ¿Qué hace tu módulo y para qué le sirve a quien usa el programa?
 
