@@ -6,7 +6,7 @@
 
 **Número de equipo:** |1|
 **Característica única:** Nuevo tipo de vehiculo "Moto"
-**Tema académico:** [Inserta aquí tu respuesta]
+**Tema académico:** Herramientas de desarrollo de software: VSCode y GitHub
 
 ## 2. Integrantes
 
@@ -15,7 +15,7 @@
 | 1 | 26100 | Regina Murillo Arellano | [reginamurilloa] | Catálogo de tipos |
 | 2 | 26081 | Fatima Marisol Orozco Castro| [fatimaorz] | Registro de entrada |
 | 3 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Registro de salida |
-| 4 | 26113 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Códigos de lote |
+| 4 | 26113 | Andrés Galindo Dávila | andresgalindod-rgb | Códigos de lote |
 | 5 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Mapa del estacionamiento |
 | 6 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Característica única |
 
@@ -175,7 +175,7 @@ Enlace a la documentación de cada integrante.
 | 1 | [docs/26100/modulo.md] |
 | 2 | [docs/26081/modulo.md](docs/docs/26081/modulo.md) |
 | 3 | [Inserta aquí tu respuesta] |
-| 4 | [Inserta aquí tu respuesta] |
+| 4 | [docs/docs/26113/modulo.md](docs/docs/26113/modulo.md) |
 | 5 | [Inserta aquí tu respuesta] |
 | 6 | [Inserta aquí tu respuesta] |
 
