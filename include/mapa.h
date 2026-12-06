@@ -2,7 +2,7 @@
 
 // =====================================================
 // MODULO 5: MAPA DEL ESTACIONAMIENTO
-// Responsable: [Roberto Emiliano Velazquez Ibarra]
+// Responsable: [Roberto Emiliano Velazquez Ibarra-26166]
 //
 // Que hace:
 //   - Muestra la matriz de cajones: X para ocupado, . para libre y
