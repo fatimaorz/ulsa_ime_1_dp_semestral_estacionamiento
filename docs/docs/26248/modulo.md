@@ -19,6 +19,8 @@ Le sirve al usuario porque evita que el simulador corra con datos malos y truene
 
 Mi módulo recibe dos parámetros: tipos, que es el arreglo con el catálogo de tipos de vehículo, cada uno con su nombre y su capacidad, y cantidad, que dice cuántos tipos hay. No pide nada por teclado, porque los datos ya vienen definidos desde estacionamiento.h
 
+Produce dos cosas. Imprime un mensaje de ERROR EN EL CATALOGO por cada problema que encuentra, ya sea nombre vacío, letras que no son mayúsculas, tipo repetido o capacidad fuera de rango, y si hubo al menos un error agrega que el programa no puede iniciar y que se corrija el catálogo. Además devuelve un bool: false si hubo errores y true si todo está bien.
+
 ## 4. Receta
 
 Tu receta en pseudocódigo, escrita antes de programar.
