@@ -29,6 +29,35 @@ std::string solicitarCodigoSalida() {
     );
 }
 
+
+Cajon* registrarSalida(
+    Estacionamiento& est,
+    const std::string& codigo
+) {
+    // Obtener el cajon mediante el modulo 4.
+    Cajon* cajon = codigoACajon(est, codigo);
+
+    // Verificar si el codigo es invalido o el lote no existe.
+    if (cajon == nullptr) {
+        avisarCodigoInvalido(est, codigo);
+        return nullptr;
+    }
+
+    // Verificar si el cajon ya esta libre.
+    if (!cajon->ocupado) {
+        std::cout << "Rechazado: el lote ya esta libre."
+                  << std::endl;
+        return nullptr;
+    }
+
+    // Liberar el cajon.
+    cajon->ocupado = false;
+
+    std::cout << "Salida registrada." << std::endl;
+
+    return cajon;
+}
+
 // ---------- Antes de programar, responde en tu receta ----------
 //
 // 1. ¿Que casos de rechazo hay? Piensa en un codigo mal escrito, un lote
