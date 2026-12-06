@@ -76,7 +76,7 @@ FIN FUNCION
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+Aprendí que a veces las cosas son mucho mas faciles con otros metodos, este proyecto la primera vez fue con temas sencillos pero se me hizo un poco tedioso por que se repetia demasiado el else, pero con los apuntadores es mucho mas fácil pero el tema de los apuntadores es un poco mas complejo y que requiere mas atención y mas intentos.
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
