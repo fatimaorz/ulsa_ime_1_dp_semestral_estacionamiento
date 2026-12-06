@@ -25,7 +25,28 @@
 #include "codigos_lote.h"
 
 // ---------- Antes de programar, responde en tu receta ----------
-//
+//buscarCajonLibre(e, fila):
+ //   p   <- inicio de la fila "fila" de la matriz
+  //  fin <- p + capacidad del tipo
+  //  MIENTRAS p < fin:
+  //      SI el cajon p esta libre: DEVOLVER p
+  //      avanzar p
+  //  DEVOLVER nullptr
+
+  // registrarEntrada(e, tipoTexto):
+  //  fila <- buscar el tipo en el catalogo
+  //  SI no existe:
+  //      avisar, mostrar tipos validos
+  //      DEVOLVER nullptr
+//  cajon <- buscarCajonLibre(e, fila)
+ //   SI cajon es nullptr:
+ //       avisar zona llena
+ //       DEVOLVER nullptr
+ //   marcar cajon como ocupado (a traves del apuntador)
+ //   columna <- cajon - inicio de la fila
+ //   mostrar el codigo armado con fila y columna
+  //  DEVOLVER cajon
+  
 // 1. Con el tipo encontrado, ¿como sabes en que fila de la matriz buscar?
 //    Revisa la nota de C++ de catalogo.h.
 // 2. ¿Hasta que columna recorres la fila: hasta MAX_CAJONES o hasta la
@@ -36,7 +57,7 @@
 //    de la matriz o una copia?
 // 5. ¿Que otros datos del Cajon deberias guardar al ocuparlo?
 //    Revisa las pistas de estacionamiento.h.
-//
+
 // ---------- Conexion con la caracteristica unica ----------
 //
 // La caracteristica unica de algunos equipos necesita actuar justo
@@ -55,3 +76,44 @@
 //     }
 //
 // ---------- Escribe aqui tus funciones ----------
+// Busca el primer cajon libre de la fila indicada, de izquierda a derecha.
+// Recibe: e (estacionamiento), fila (indice del tipo en el catalogo)
+// Devuelve: apuntador al cajon libre, o nullptr si la zona esta llena.
+Cajon* buscarCajonLibre(Estacionamiento& est, int fila) {
+    Cajon* p = est.cajones[fila];
+    Cajon* fin = p + est.tipos[fila].capacidad;
+
+    for (; p < fin; ++p) {
+        if (!p->ocupado) {
+            return p;
+        }
+    }
+
+    return nullptr;
+}
+
+Cajon* registrarEntrada(Estacionamiento& est, const std::string& tipoTexto) {
+    TipoVehiculo* tipo = buscarTipo(est, tipoTexto);
+
+    if (tipo == nullptr) {
+        std::cout << "Tipo de vehiculo no valido." << std::endl;
+        mostrarTipos(est);
+        return nullptr;
+    }
+
+    int fila = tipo - est.tipos;
+    Cajon* cajon = buscarCajonLibre(est, fila);
+
+    if (cajon == nullptr) {
+        std::cout << "Zona llena. Entrada rechazada." << std::endl;
+        return nullptr;
+    }
+
+    cajon->ocupado = true;
+
+    int columna = static_cast<int>(cajon - est.cajones[fila]);
+    std::cout << "Entrada registrada. Lote asignado: "
+              << armarCodigo(est, fila, columna) << std::endl;
+
+    return cajon;
+}

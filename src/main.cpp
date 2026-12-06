@@ -11,6 +11,7 @@
 // Lean PROYECTO.md antes de escribir codigo.
 
 #include <iostream>
+#include <string>
 
 #include "utilerias.h"
 #include "estacionamiento.h"
@@ -22,9 +23,56 @@
 #include "caracteristica.h"
 
 int main() {
+    Estacionamiento est;
+    inicializarCatalogo(est);
+
+    if (!validarCatalogo(est.tipos, NUM_TIPOS)) {
+        return 1;
+    }
+
+    const int OPCION_SALIR = 4;
+    int opcion = 0;
+
+    do {
+        std::cout << "\n1. Registrar entrada\n"
+                  << "2. Registrar salida\n"
+                  << "3. Mostrar mapa\n"
+                  << "4. Salir\n";
+
+        opcion = leerEntero("Opcion: ");
+
+        switch (opcion) {
+            case 1: {
+                std::string tipo = leerCadena("Tipo de vehiculo: ");
+                Cajon* cajon = registrarEntrada(est, tipo);
+                if (cajon != nullptr) {
+                    // CONEXION 1: caracteristica unica
+                }
+                break;
+            }
+            case 2: {
+                std::string codigo = leerCadena("Codigo de lote: ");
+                Cajon* cajon = registrarSalida(est, codigo);
+                if (cajon != nullptr) {
+                    // CONEXION 2: caracteristica unica
+                }
+                break;
+            }
+            case 3:
+                mostrarMapa(est);
+                break;
+            case OPCION_SALIR:
+                std::cout << "Hasta luego." << std::endl;
+                break;
+            default:
+                std::cout << "Opcion no valida." << std::endl;
+        }
+    } while (opcion != OPCION_SALIR);
+
+    return 0;
+}
     // Todos los datos del programa viven en esta variable.
     // Se pasa por referencia a cada modulo. No usen variables globales.
-    Estacionamiento est;
 
     // TODO: llenen el catalogo con la funcion del modulo 1.
 
@@ -85,6 +133,3 @@ int main() {
     // Paso 11: ejecutar los pasos de la caracteristica unica del equipo.
     // Paso 12: teclear una opcion de menu inexistente (rechazo) y salir.
 
-    (void)est;  // Borren esta linea cuando usen est en el menu.
-    return 0;
-}

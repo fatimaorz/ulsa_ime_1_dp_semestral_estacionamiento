@@ -99,3 +99,46 @@
 // 5. ¿Que muestra el reporte si no hay vehiculos?
 
 // ---------- Escriban aqui sus funciones ----------
+
+    bool validarCatalogo(const TipoVehiculo* tipos, int cantidad) {
+    int errores = 0;
+
+     for (int i = 0; i < cantidad; i++) {
+        if (strlen(tipos[i].nombre) == 0) {
+            std::cout << "ERROR EN EL CATALOGO: hay un tipo con nombre vacio." << std::endl;
+            errores++;
+        }
+
+
+
+        for (int k = 0; tipos[i].nombre[k] != '\0'; k++) {
+            if (!isupper(tipos[i].nombre[k])) {
+                std::cout << "ERROR EN EL CATALOGO: el nombre " << tipos[i].nombre
+                          << " solo debe tener letras mayusculas." << std::endl;
+                errores++;
+                break;
+            }
+        }
+
+
+          for (int j = i + 1; j < cantidad; j++) {
+            if (strcmp(tipos[i].nombre, tipos[j].nombre) == 0) {
+                std::cout << "ERROR EN EL CATALOGO: el tipo " << tipos[i].nombre
+                          << " esta repetido." << std::endl;
+                errores++;
+            }
+        }
+
+        if (tipos[i].capacidad < 1 || tipos[i].capacidad > MAX_CAJONES) {
+            std::cout << "ERROR EN EL CATALOGO: la capacidad de " << tipos[i].nombre
+                      << " debe estar entre 1 y " << MAX_CAJONES << "." << std::endl;
+            errores++;
+        }
+    }
+
+     if (errores > 0) {
+        std::cout << "El programa no puede iniciar. Corrija el catalogo en estacionamiento.h." << std::endl;
+        return false;
+    }
+    return true;
+}
