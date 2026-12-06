@@ -63,7 +63,7 @@ Tipos de Vehiculos: nombre, capacidad, buscarTipo, mostrarTipo, inicializarCatal
 
 **Cajon** (módulos 2, 3 y 5): representa un lugar de la matriz.
 - Datos: `ocupado`.
-- - Operaciones: `buscarCajonLibre` (primer cajón libre de una zona), `registrarEntrada` (lo ocupa a través de un apuntador) y `registrarSalida` (libera el cajón mediante el apuntador obtenido con `codigoACajon`).
+- Operaciones: `buscarCajonLibre` (primer cajón libre de una zona), `registrarEntrada` (lo ocupa a través de un apuntador) y `registrarSalida` (libera el cajón mediante el apuntador obtenido con `codigoACajon`).
 - Por qué: se maneja por apuntador para modificar el cajón real de la matriz y no una copia. El código del lote no se guarda en el cajón: se arma con `armarCodigo` a partir de su fila y su columna.
 
 **Estacionamiento** (todos los módulos): agrupa todos los datos del programa.
@@ -94,7 +94,10 @@ Convenciones acordadas:
 - La fila de un tipo se obtiene restando apuntadores: `fila = tipo - est.tipos`.
 - La columna de un cajón se obtiene con `columna = cajon - est.cajones[fila]`.
 - Un lote existe solo si su número está entre 1 y la capacidad de su tipo, no entre 1 y `MAX_CAJONES`.
+**Correcciones y ajustes de integración:**
 
+- En `caracteristica.h`, se corrigió el uso de funciones de C para comparar cadenas, sustituyendo `strlen()` por `.empty()` y `strcmp()` por `==`, debido a que el campo `nombre` de `TipoVehiculo` utiliza `std::string`.
+- En `main.cpp`, se conectó la función `solicitarCodigoSalida()` para que la solicitud del código de lote se realice desde el módulo 3.
 
 ## 7. Característica única
 
@@ -119,7 +122,67 @@ No tuvimos que tocar ningún módulo porque el programa está generalizado: los 
 **Pruebas de la característica.** El equipo 1 copia aquí la salida de sus dos pruebas con un catálogo inválido. Los demás equipos copian la salida de una corrida donde se vea su característica.
 
 ```
-[Inserta aquí tu respuesta]
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 1
+Tipo de vehiculo: SUV
+Entrada registrada. Lote asignado: SUV-01
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 1
+Tipo de vehiculo: MOTO 
+Entrada registrada. Lote asignado: MOTO-01
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 1 
+Tipo de vehiculo: MOTO
+Entrada registrada. Lote asignado: MOTO-02
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 1
+Tipo de vehiculo: MOTO
+Zona llena. Entrada rechazada.
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 3
+--- MAPA DEL ESTACIONAMIENTO ---
+TIPO          1  2  3
+SUV           X  .  -
+SEDAN         .  .  -
+COMPACTO      .  .  .
+MOTO          X  X  -
+
+X: ocupado   .: libre   -: no existe
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 2
+Ingrese el codigo del lote para registrar la salida: SUV-01
+Salida registrada.
+Lote liberado: SUV-01
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 4
+Hasta luego.
 ```
 
 ## 8. Corrida del escenario
@@ -127,7 +190,156 @@ No tuvimos que tocar ningún módulo porque el programa está generalizado: los 
 Copien aquí la salida completa de la terminal al ejecutar el escenario obligatorio (sección 2.4 de `PROYECTO.md`). Los equipos 1 y 2 copian la corrida del programa base, antes de su cambio.
 
 ```
-[Inserta aquí tu respuesta]
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 3
+--- MAPA DEL ESTACIONAMIENTO ---
+TIPO          1  2  3
+SUV           .  .  -
+SEDAN         .  .  -
+COMPACTO      .  .  .
+MOTO          .  .  -
+
+X: ocupado   .: libre   -: no existe
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 1
+Tipo de vehiculo: camion
+Tipo de vehiculo no valido.
+Tipos validos:
+SUV
+SEDAN
+COMPACTO
+MOTO
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 1
+Tipo de vehiculo: SUV
+Entrada registrada. Lote asignado: SUV-01
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 1
+Tipo de vehiculo: SUV
+Entrada registrada. Lote asignado: SUV-02
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 1
+Tipo de vehiculo: SUV
+Zona llena. Entrada rechazada.
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 1
+Tipo de vehiculo: SEDAN
+Entrada registrada. Lote asignado: SEDAN-01
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 1
+Tipo de vehiculo: COMPACTO
+Entrada registrada. Lote asignado: COMPACTO-01
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 3
+--- MAPA DEL ESTACIONAMIENTO ---
+TIPO          1  2  3
+SUV           X  X  -
+SEDAN         X  .  -
+COMPACTO      X  .  .
+MOTO          .  .  -
+
+X: ocupado   .: libre   -: no existe
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 2
+Ingrese el codigo del lote para registrar la salida: suv-01
+Salida registrada.
+Lote liberado: SUV-01
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 2
+Ingrese el codigo del lote para registrar la salida: SUV-01
+Rechazado: el lote ya esta libre.
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 2
+Ingrese el codigo del lote para registrar la salida: SUV-09
+Rechazado: el codigo SUV-09 no es valido o el lote no existe.
+Escribe el codigo como TIPO-NN, por ejemplo SUV-01.
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 2  
+Ingrese el codigo del lote para registrar la salida: SUV01
+Rechazado: el codigo SUV01 no es valido o el lote no existe.
+Escribe el codigo como TIPO-NN, por ejemplo SUV-01.
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 3
+--- MAPA DEL ESTACIONAMIENTO ---
+TIPO          1  2  3
+SUV           .  X  -
+SEDAN         X  .  -
+COMPACTO      X  .  .
+MOTO          .  .  -
+
+X: ocupado   .: libre   -: no existe
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 1
+Tipo de vehiculo: MOTO
+Entrada registrada. Lote asignado: MOTO-01
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 5
+Opcion no valida.
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 4
 ```
 
 ## 9. Receta del menú
@@ -156,9 +368,9 @@ main:
                SI cajon no es nullptr:
                    (CONEXION 1: aqui se conecta la caracteristica unica)
             2: codigo <- solicitarCodigoSalida()
-            cajon <- registrarSalida(est, codigo)
-            SI cajon no es nullptr:
-              (CONEXION 2: aqui se conecta la caracteristica unica)
+   cajon <- registrarSalida(est, codigo)
+   SI cajon no es nullptr:
+       (CONEXION 2: aqui se conecta la caracteristica unica)
             3: mostrarMapa(est)
             4: mostrar "Hasta luego."
             otra: mostrar "Opcion no valida."
@@ -191,4 +403,4 @@ Enlace a la documentación de cada integrante.
 | Parte | Integrante |
 | --- | --- |
 | Tema académico | Fatima Marisol Orozco Castro |
-| Demostración | [Inserta aquí tu respuesta] |
+| Demostración | Regina Murillo |

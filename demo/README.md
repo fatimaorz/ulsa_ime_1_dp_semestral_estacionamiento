@@ -2,6 +2,8 @@
 
 En esta carpeta va la presentación del tema académico, en PowerPoint o PDF. Pueden guardar aquí también su plan B.
 
+[Presentación Factor I: VSCode y GitHub](<Presentacion Factor I VSCode y GitHub - Indivisa.pptx>)
+
 La exposición dura como máximo **10 minutos** y se presenta ante autoridades académicas:
 
 1. **Tema académico:** máximo 3 minutos.
