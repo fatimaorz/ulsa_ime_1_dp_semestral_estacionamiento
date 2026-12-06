@@ -17,7 +17,7 @@
 | 3 | 26167 | Daniel Miranda Ferreira | [Dan-Byte0] | Registro de salida |
 | 4 | 26113 | Andrés Galindo Dávila | andresgalindod-rgb | Códigos de lote |
 | 5 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Mapa del estacionamiento |
-| 6 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Característica única |
+| 6 | 26248 | Diego Serrano Martinez | [diegoserrano0103] | Característica única |
 
 > **Nota:** en los equipos de 5 integrantes, todos contribuyen al módulo 6. En esa fila escriban "Todo el equipo".
 
