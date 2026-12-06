@@ -34,6 +34,15 @@ FUNCION validarCatalogo recibe tipos y cantidad
             imprimir "ERROR EN EL CATALOGO: hay un tipo con nombre vacio."
             errores = errores + 1
         FIN SI
+
+        PARA k DESDE 0 MIENTRAS el caracter k del nombre no sea fin de cadena
+            SI el caracter k no es letra mayúscula ENTONCES
+                imprimir "ERROR EN EL CATALOGO: el nombre", nombre del tipo i,
+                         "solo debe tener letras mayusculas."
+                errores = errores + 1
+                salir de este ciclo
+            FIN SI
+        FIN PARA
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
