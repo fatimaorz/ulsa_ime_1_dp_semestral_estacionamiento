@@ -175,7 +175,7 @@ Enlace a la documentación de cada integrante.
 | --- | --- |
 | 1 | [docs/26100/modulo.md] |
 | 2 | [docs/26081/modulo.md](docs/docs/26081/modulo.md) |
-| 3 | [Inserta aquí tu respuesta] |
+| 3 | [docs/26167/modulo.md](docs/docs/26167/modulo.md) |
 | 4 | [docs/docs/26113/modulo.md](docs/docs/26113/modulo.md) |
 | 5 | [Inserta aquí tu respuesta] |
 | 6 | [Inserta aquí tu respuesta] |
