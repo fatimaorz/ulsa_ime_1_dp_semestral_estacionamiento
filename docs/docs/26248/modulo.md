@@ -9,20 +9,40 @@
 
 ¿Qué hace tu módulo y para qué le sirve a quien usa el programa?
 
-[Inserta aquí tu respuesta]
+Mi módulo revisa que el catálogo de tipos de vehículo esté bien antes de que arranque el programa: que cada tipo tenga nombre, que esté en mayúsculas, que no se repita y que la capacidad esté entre 1 y el máximo de cajones. Si algo falla, avisa qué es y dónde corregirlo; si todo está bien, deja que el programa siga.
+
+Le sirve al usuario porque evita que el simulador corra con datos malos y truene después, y le muestra todos los errores de una vez para no andar corrigiendo uno por uno.
 
 ## 3. Entradas y salidas
 
 ¿Qué recibe tu módulo (parámetros y datos del teclado) y qué produce (lo que imprime o devuelve)?
 
-[Inserta aquí tu respuesta]
+Mi módulo recibe dos parámetros: tipos, que es el arreglo con el catálogo de tipos de vehículo, cada uno con su nombre y su capacidad, y cantidad, que dice cuántos tipos hay. No pide nada por teclado, porque los datos ya vienen definidos desde estacionamiento.h
+
+Produce dos cosas. Imprime un mensaje de ERROR EN EL CATALOGO por cada problema que encuentra, ya sea nombre vacío, letras que no son mayúsculas, tipo repetido o capacidad fuera de rango, y si hubo al menos un error agrega que el programa no puede iniciar y que se corrija el catálogo. Además devuelve un bool: false si hubo errores y true si todo está bien.
 
 ## 4. Receta
 
 Tu receta en pseudocódigo, escrita antes de programar.
 
 ```
-[Inserta aquí tu respuesta]
+FUNCION validarCatalogo recibe tipos y cantidad
+    errores = 0
+
+  PARA i DESDE 0 HASTA cantidad - 1
+        SI el nombre del tipo i está vacío ENTONCES
+            imprimir "ERROR EN EL CATALOGO: hay un tipo con nombre vacio."
+            errores = errores + 1
+        FIN SI
+
+        PARA k DESDE 0 MIENTRAS el caracter k del nombre no sea fin de cadena
+            SI el caracter k no es letra mayúscula ENTONCES
+                imprimir "ERROR EN EL CATALOGO: el nombre", nombre del tipo i,
+                         "solo debe tener letras mayusculas."
+                errores = errores + 1
+                salir de este ciclo
+            FIN SI
+        FIN PARA
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
