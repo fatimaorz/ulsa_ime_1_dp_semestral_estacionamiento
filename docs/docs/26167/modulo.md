@@ -72,12 +72,12 @@ Durante la integración también realicé ajustes para conectar la solicitud del
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+[Aprendí a trabajar y  a reforzar funciones, estructuras, matrices y apuntadores en C++. También comprendí cómo dividir un programa en módulos y cómo conectar el trabajo de diferentes integrantes para construir un solo proyecto, algo que facilitó por completo el proyecto.]
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+[Considero que los apuntadores, las estructuras, funciones, matriz serán de los conocimientos más útiles para mi carrera de Ingeniería Mecatrónica, porque permiten organizar programas y manipular datos de una manera más eficiente. Estos conocimientos pueden aplicarse en sistemas de control, automatización y programación de microcontroladores.]
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+[Me gustaría y debo organizar mejor mi tiempo, realizar ls trabajos o iniciarlos desde el dia 1, probar cada parte del programa conforme la voy desarrollando, también el comunicarme constantemente con mis compañeros para evitar problemas durante la integración de los módulos.]
