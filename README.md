@@ -88,6 +88,7 @@ Escriban las funciones que usan varios módulos (por ejemplo, las del módulo 4)
 | `registrarSalida` | `Estacionamiento&`, `const string& codigo` | `Cajon*` o `nullptr` | main |
 | `mostrarMapa` | `const Estacionamiento&` | nada (imprime el mapa) | main |
 | `validarCatalogo` | `const TipoVehiculo*`, `int cantidad` | `bool` (true si es válido) | main |
+| `solicitarCodigoSalida` | nada | `string` (código ingresado por el usuario) | main |
 
 Convenciones acordadas:
 - La fila de un tipo se obtiene restando apuntadores: `fila = tipo - est.tipos`.
