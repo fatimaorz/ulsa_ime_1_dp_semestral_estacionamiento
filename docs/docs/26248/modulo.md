@@ -26,7 +26,9 @@ Produce dos cosas. Imprime un mensaje de ERROR EN EL CATALOGO por cada problema 
 Tu receta en pseudocódigo, escrita antes de programar.
 
 ```
-[Inserta aquí tu respuesta]
+FUNCION validarCatalogo recibe tipos y cantidad
+    errores = 0
+
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
