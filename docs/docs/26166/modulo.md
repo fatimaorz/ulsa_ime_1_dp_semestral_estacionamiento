@@ -52,18 +52,18 @@ mostrarMapa(est):
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
 
-[Inserta aquí tu respuesta]
+[Sí, probé mi receta a mano con el catálogo de mi equipo (SUV 2, SEDAN 2, COMPACTO 3, MOTO 2 y MAX_CAJONES 3). Con el estacionamiento vacío, SUV, SEDAN y MOTO salen ". . -" y COMPACTO ". . .", porque la columna 3 solo existe para COMPACTO. Después de registrar SUV-01, SUV-02, SEDAN-01 y COMPACTO-01, quedan SUV "X X -", SEDAN "X . -", COMPACTO "X . ." y MOTO ". . -". Al sacar suv-01 y meter otro SUV, el mapa vuelve a quedar igual. Así comprobé que hay que revisar primero si el cajón existe y después si está ocupado; si no, un cajón que no existe saldría como libre. No tuve que corregir la lógica.]
 
 ## 5. Reflexión del semestre
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+[Aprendí a recorrer una matriz con ciclos anidados: el ciclo de afuera recorre los tipos y el de adentro los cajones. ]
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+[Creo que lo que más me va a servir es trabajar con matrices y ciclos anidados, y pensar la solución antes de programarla. En Mecatrónica muchas cosas se organizan en filas y columnas, como una matriz de LEDs, un teclado o las lecturas de varios sensores.]
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+[Escribiría la receta primero y la probaría a mano antes de programar, para encontrar los errores en papel y no en el código.]
