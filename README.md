@@ -159,9 +159,9 @@ main:
                SI cajon no es nullptr:
                    (CONEXION 1: aqui se conecta la caracteristica unica)
             2: codigo <- solicitarCodigoSalida()
-            cajon <- registrarSalida(est, codigo)
-            SI cajon no es nullptr:
-              (CONEXION 2: aqui se conecta la caracteristica unica)
+   cajon <- registrarSalida(est, codigo)
+   SI cajon no es nullptr:
+       (CONEXION 2: aqui se conecta la caracteristica unica)
             3: mostrarMapa(est)
             4: mostrar "Hasta luego."
             otra: mostrar "Opcion no valida."
