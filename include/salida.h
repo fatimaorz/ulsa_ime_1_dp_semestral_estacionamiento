@@ -59,6 +59,12 @@ Cajon* registrarSalida(
 }
 
 
+Cajon* ejecutarSalida(Estacionamiento& est) {
+    std::string codigo = solicitarCodigoSalida();
+
+    return registrarSalida(est, codigo);
+}
+
 // ---------- Conexion con la caracteristica unica ----------
 //
 // Algunas caracteristicas necesitan actuar justo despues de una salida
