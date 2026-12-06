@@ -51,7 +51,7 @@ int main() {
                 break;
             }
             case 2: {
-                std::string codigo = leerCadena("Codigo de lote: ");
+                std::string codigo = solicitarCodigoSalida();
                 Cajon* cajon = registrarSalida(est, codigo);
                 if (cajon != nullptr) {
                     // CONEXION 2: caracteristica unica
