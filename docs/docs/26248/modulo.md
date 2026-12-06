@@ -43,6 +43,14 @@ FUNCION validarCatalogo recibe tipos y cantidad
                 salir de este ciclo
             FIN SI
         FIN PARA
+
+        PARA j DESDE i + 1 HASTA cantidad - 1
+            SI nombre del tipo i es igual al nombre del tipo j ENTONCES
+                imprimir "ERROR EN EL CATALOGO: el tipo", nombre del tipo i,
+                         "esta repetido."
+                errores = errores + 1
+            FIN SI
+        FIN PARA
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
