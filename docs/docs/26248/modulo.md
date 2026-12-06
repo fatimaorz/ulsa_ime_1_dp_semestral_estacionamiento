@@ -51,6 +51,13 @@ FUNCION validarCatalogo recibe tipos y cantidad
                 errores = errores + 1
             FIN SI
         FIN PARA
+
+         SI capacidad del tipo i < 1 O capacidad del tipo i > MAX_CAJONES ENTONCES
+            imprimir "ERROR EN EL CATALOGO: la capacidad de", nombre del tipo i,
+                     "debe estar entre 1 y", MAX_CAJONES
+            errores = errores + 1
+        FIN SI
+    FIN PARA
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
