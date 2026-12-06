@@ -22,6 +22,13 @@
 #include "estacionamiento.h"
 #include "codigos_lote.h"
 
+
+std::string solicitarCodigoSalida() {
+    return leerCadena(
+        "Ingrese el codigo del lote para registrar la salida: "
+    );
+}
+
 // ---------- Antes de programar, responde en tu receta ----------
 //
 // 1. ¿Que casos de rechazo hay? Piensa en un codigo mal escrito, un lote
