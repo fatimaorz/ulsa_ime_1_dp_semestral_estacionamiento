@@ -29,6 +29,11 @@ Tu receta en pseudocódigo, escrita antes de programar.
 FUNCION validarCatalogo recibe tipos y cantidad
     errores = 0
 
+  PARA i DESDE 0 HASTA cantidad - 1
+        SI el nombre del tipo i está vacío ENTONCES
+            imprimir "ERROR EN EL CATALOGO: hay un tipo con nombre vacio."
+            errores = errores + 1
+        FIN SI
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
