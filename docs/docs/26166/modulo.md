@@ -2,20 +2,28 @@
 
 **Nombre:** Roberto Emiliano Velazquez Ibarra 
 **Matrícula:** 26166
-**Módulo:** [Inserta aquí tu respuesta]  
-**Archivo de código:** [Inserta aquí tu respuesta]
+**Módulo:** [5]  
+**Archivo de código:** [mapa.h]
 
 ## 2. Propósito
 
 ¿Qué hace tu módulo y para qué le sirve a quien usa el programa?
 
-[Inserta aquí tu respuesta]
+[Mi modulo muestra el mapa del estacionamiento: una tabla con una fila por tipo de
+vehiculo y una columna por cajon. Cada cajon aparece como X (ocupado), . (libre) o
+ (no existe, porque la capacidad de ese tipo es menor que MAX_CAJONES). Le sirve
+al usuario para ver de un vistazo donde hay lugar antes de registrar una entrada.]
 
 ## 3. Entradas y salidas
 
 ¿Qué recibe tu módulo (parámetros y datos del teclado) y qué produce (lo que imprime o devuelve)?
 
-[Inserta aquí tu respuesta]
+[Entradas: mostrarMapa recibe el Estacionamiento por referencia constante
+(const Estacionamiento&), porque solo lo lee: no lo copia y no puede modificarlo
+por error. No pide datos por teclado. mostrarEncabezado no recibe parametros.
+
+Salidas: no devuelve nada (son procedimientos void). Imprime en pantalla el titulo,
+el encabezado con los numeros de cajon, una fila por tipo y la leyenda.]
 
 ## 4. Receta
 
