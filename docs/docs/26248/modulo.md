@@ -80,7 +80,7 @@ Aprendí que a veces las cosas son mucho mas faciles con otros metodos, este pro
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+En todo el semestre creo que me va a servir lo mismo del punto anterior, no por que el tema sea más fácil de entender significa que me va ayudar en todos los prcesos que tenga que hacer, 
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
