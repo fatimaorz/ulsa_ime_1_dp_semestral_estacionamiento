@@ -11,6 +11,8 @@
 
 Mi módulo revisa que el catálogo de tipos de vehículo esté bien antes de que arranque el programa: que cada tipo tenga nombre, que esté en mayúsculas, que no se repita y que la capacidad esté entre 1 y el máximo de cajones. Si algo falla, avisa qué es y dónde corregirlo; si todo está bien, deja que el programa siga.
 
+Le sirve al usuario porque evita que el simulador corra con datos malos y truene después, y le muestra todos los errores de una vez para no andar corrigiendo uno por uno.
+
 ## 3. Entradas y salidas
 
 ¿Qué recibe tu módulo (parámetros y datos del teclado) y qué produce (lo que imprime o devuelve)?
