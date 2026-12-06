@@ -104,7 +104,7 @@
     int errores = 0;
 
      for (int i = 0; i < cantidad; i++) {
-        if (strlen(tipos[i].nombre) == 0) {
+        if (tipos[i].nombre.empty()) {
             std::cout << "ERROR EN EL CATALOGO: hay un tipo con nombre vacio." << std::endl;
             errores++;
         }
