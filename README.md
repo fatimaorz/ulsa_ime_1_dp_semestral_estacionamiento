@@ -6,7 +6,7 @@
 
 **Número de equipo:** |1|
 **Característica única:** Nuevo tipo de vehiculo "Moto"
-**Tema académico:** [Inserta aquí tu respuesta]
+**Tema académico:** Herramientas de desarrollo de software: VSCode y GitHub
 
 ## 2. Integrantes
 
@@ -175,7 +175,7 @@ Enlace a la documentación de cada integrante.
 | 1 | [docs/26100/modulo.md] |
 | 2 | [docs/26081/modulo.md](docs/docs/26081/modulo.md) |
 | 3 | [Inserta aquí tu respuesta] |
-| 4 | [Inserta aquí tu respuesta] |
+| 4 | [docs/docs/26113/modulo.md](docs/docs/26113/modulo.md) |
 | 5 | [Inserta aquí tu respuesta] |
 | 6 | [Inserta aquí tu respuesta] |
 
