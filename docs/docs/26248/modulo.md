@@ -17,14 +17,55 @@ Le sirve al usuario porque evita que el simulador corra con datos malos y truene
 
 ¿Qué recibe tu módulo (parámetros y datos del teclado) y qué produce (lo que imprime o devuelve)?
 
-[Inserta aquí tu respuesta]
+Mi módulo recibe dos parámetros: tipos, que es el arreglo con el catálogo de tipos de vehículo, cada uno con su nombre y su capacidad, y cantidad, que dice cuántos tipos hay. No pide nada por teclado, porque los datos ya vienen definidos desde estacionamiento.h
+
+Produce dos cosas. Imprime un mensaje de ERROR EN EL CATALOGO por cada problema que encuentra, ya sea nombre vacío, letras que no son mayúsculas, tipo repetido o capacidad fuera de rango, y si hubo al menos un error agrega que el programa no puede iniciar y que se corrija el catálogo. Además devuelve un bool: false si hubo errores y true si todo está bien.
 
 ## 4. Receta
 
 Tu receta en pseudocódigo, escrita antes de programar.
 
 ```
-[Inserta aquí tu respuesta]
+INICIO validarCatalogo (recibe el catálogo de tipos y la cantidad de tipos)
+
+    errores = 0
+
+    PARA cada tipo del catálogo HACER
+
+        SI el nombre del tipo está vacío ENTONCES
+            mostrar mensaje: hay un tipo con nombre vacío
+            errores = errores + 1
+        FIN SI
+
+        PARA cada letra del nombre HACER
+            SI la letra no es mayúscula ENTONCES
+                mostrar mensaje: el nombre solo debe tener letras mayúsculas
+                errores = errores + 1
+                terminar la revisión de este nombre
+            FIN SI
+        FIN PARA
+
+        PARA cada tipo que va después del actual HACER
+            SI tiene el mismo nombre que el actual ENTONCES
+                mostrar mensaje: el tipo está repetido
+                errores = errores + 1
+            FIN SI
+        FIN PARA
+
+         SI capacidad del tipo i < 1 O capacidad del tipo i > MAX_CAJONES ENTONCES
+            imprimir "ERROR EN EL CATALOGO: la capacidad de", nombre del tipo i,
+                     "debe estar entre 1 y", MAX_CAJONES
+            errores = errores + 1
+        FIN SI
+    FIN PARA
+
+      SI errores > 0 ENTONCES
+        imprimir "El programa no puede iniciar. Corrija el catalogo en estacionamiento.h."
+        REGRESAR falso
+    FIN SI
+
+     REGRESAR verdadero
+FIN FUNCION
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
