@@ -2,7 +2,7 @@
 
 // =====================================================
 // MODULO 3: REGISTRO DE SALIDA
-// Responsable: [nombre y matricula]
+// Responsable: [Daniel Miranda, 26167]
 //
 // Que hace:
 //   - Pide el codigo del lote.
