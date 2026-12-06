@@ -78,7 +78,7 @@ Escriban las funciones que usan varios módulos (por ejemplo, las del módulo 4)
 
 | Función | Recibe | Devuelve | La usan |
 | --- | --- | --- | --- |
-| `aMayusculas` (utilerias.h) | `const string& texto` | copia en mayúsculas | 1,3, 4 |
+| `aMayusculas` (utilerias.h) | `const string& texto` | copia en mayúsculas | 1, 3, 4 |
 | `buscarTipo` | `Estacionamiento&`, `const string& nombre` | `TipoVehiculo*` o `nullptr` | 2, 4 |
 | `mostrarTipos` | `const Estacionamiento&` | nada (imprime los tipos válidos) | 2 |
 | `armarCodigo` | `const Estacionamiento&`, `int fila`, `int columna` | `string` (por ejemplo "SUV-01") | 2, 3, 5 |
