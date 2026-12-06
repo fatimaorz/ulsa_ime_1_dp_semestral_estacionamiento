@@ -17,7 +17,7 @@
 | 3 | 26167 | Daniel Miranda Ferreira | [Dan-Byte0] | Registro de salida |
 | 4 | 26113 | Andrés Galindo Dávila | andresgalindod-rgb | Códigos de lote |
 | 5 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Mapa del estacionamiento |
-| 6 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Característica única |
+| 6 | 26248 | Diego Serrano Martinez | [diegoserrano0103] | Característica única |
 
 > **Nota:** en los equipos de 5 integrantes, todos contribuyen al módulo 6. En esa fila escriban "Todo el equipo".
 
@@ -63,7 +63,7 @@ Tipos de Vehiculos: nombre, capacidad, buscarTipo, mostrarTipo, inicializarCatal
 
 **Cajon** (módulos 2, 3 y 5): representa un lugar de la matriz.
 - Datos: `ocupado`.
-- - Operaciones: `buscarCajonLibre` (primer cajón libre de una zona), `registrarEntrada` (lo ocupa a través de un apuntador) y `registrarSalida` (libera el cajón mediante el apuntador obtenido con `codigoACajon`).
+- - - Operaciones: `buscarCajonLibre` (primer cajón libre de una zona), `registrarEntrada` (lo ocupa a través de un apuntador) y `registrarSalida` (libera el cajón mediante el apuntador obtenido con `codigoACajon`).
 - Por qué: se maneja por apuntador para modificar el cajón real de la matriz y no una copia. El código del lote no se guarda en el cajón: se arma con `armarCodigo` a partir de su fila y su columna.
 
 **Estacionamiento** (todos los módulos): agrupa todos los datos del programa.
@@ -94,7 +94,10 @@ Convenciones acordadas:
 - La fila de un tipo se obtiene restando apuntadores: `fila = tipo - est.tipos`.
 - La columna de un cajón se obtiene con `columna = cajon - est.cajones[fila]`.
 - Un lote existe solo si su número está entre 1 y la capacidad de su tipo, no entre 1 y `MAX_CAJONES`.
+**Correcciones y ajustes de integración:**
 
+- En `caracteristica.h`, se corrigió el uso de funciones de C para comparar cadenas, sustituyendo `strlen()` por `.empty()` y `strcmp()` por `==`, debido a que el campo `nombre` de `TipoVehiculo` utiliza `std::string`.
+- En `main.cpp`, se conectó la función `solicitarCodigoSalida()` para que la solicitud del código de lote se realice desde el módulo 3.
 
 ## 7. Característica única
 
@@ -156,9 +159,9 @@ main:
                SI cajon no es nullptr:
                    (CONEXION 1: aqui se conecta la caracteristica unica)
             2: codigo <- solicitarCodigoSalida()
-            cajon <- registrarSalida(est, codigo)
-            SI cajon no es nullptr:
-              (CONEXION 2: aqui se conecta la caracteristica unica)
+   cajon <- registrarSalida(est, codigo)
+   SI cajon no es nullptr:
+       (CONEXION 2: aqui se conecta la caracteristica unica)
             3: mostrarMapa(est)
             4: mostrar "Hasta luego."
             otra: mostrar "Opcion no valida."
