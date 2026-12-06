@@ -76,12 +76,12 @@ FIN FUNCION
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+Aprendí que a veces las cosas son mucho mas faciles con otros metodos, este proyecto la primera vez fue con temas sencillos pero se me hizo un poco tedioso por que se repetia demasiado el else, pero con los apuntadores es mucho mas fácil pero el tema de los apuntadores es un poco mas complejo y que requiere mas atención y mas intentos.
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+En todo el semestre creo que me va a servir lo mismo del punto anterior, no por que el tema sea más fácil de entender significa que me va ayudar en todos los prcesos que tenga que hacer.
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+El siguiente semestre creo que puedo cambiar la manera en la que utilice Inteligencia artificial, creo que la utilizaria para repasar los temas vistos el mismo día para no tener dificultad en meses avanzados 
