@@ -58,17 +58,8 @@ Cajon* registrarSalida(
     return cajon;
 }
 
-// ---------- Antes de programar, responde en tu receta ----------
-//
-// 1. ¿Que casos de rechazo hay? Piensa en un codigo mal escrito, un lote
-//    que no existe y un lote que esta libre. ¿Cuales detecta el modulo 4
-//    y cual detectas tu? Los dos primeros pueden compartir mensaje; el
-//    lote libre tiene el suyo.
-// 2. Si el modulo 4 te devuelve nullptr, ¿que significa?
-// 3. ¿Que cambia en el cajon cuando el vehiculo sale? ¿Que datos conviene
-//    conservar, aunque el cajon ya este libre?
-// 4. ¿Por que no necesitas recorrer la matriz en este modulo?
-//
+
+
 // ---------- Conexion con la caracteristica unica ----------
 //
 // Algunas caracteristicas necesitan actuar justo despues de una salida
