@@ -16,7 +16,7 @@
 | 2 | 26081 | Fatima Marisol Orozco Castro| [fatimaorz] | Registro de entrada |
 | 3 | 26167 | Daniel Miranda Ferreira | [Dan-Byte0] | Registro de salida |
 | 4 | 26113 | Andrés Galindo Dávila | andresgalindod-rgb | Códigos de lote |
-| 5 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Mapa del estacionamiento |
+| 5 | 26166 | Roberto Emiliano Velazque Ibarra | [robertovelazquez-ui] | Mapa del estacionamiento |
 | 6 | 26248 | Diego Serrano Martinez | [diegoserrano0103] | Característica única |
 
 > **Nota:** en los equipos de 5 integrantes, todos contribuyen al módulo 6. En esa fila escriban "Todo el equipo".
@@ -389,7 +389,7 @@ Enlace a la documentación de cada integrante.
 | 2 | [docs/26081/modulo.md](docs/docs/26081/modulo.md) |
 | 3 | [docs/26167/modulo.md](docs/docs/26167/modulo.md) |
 | 4 | [docs/docs/26113/modulo.md](docs/docs/26113/modulo.md) |
-| 5 | [Inserta aquí tu respuesta] |
+| 5 | [docs/docs/26166/modulo.md] |
 | 6 | [Inserta aquí tu respuesta] |
 
 <!-- En equipos de cinco, la fila 6 enlaza a docs/modulo_6/modulo.md. -->
