@@ -9,7 +9,7 @@
 
 ¿Qué hace tu módulo y para qué le sirve a quien usa el programa?
 
-[Inserta aquí tu respuesta]
+Mi módulo revisa que el catálogo de tipos de vehículo esté bien antes de que arranque el programa: que cada tipo tenga nombre, que esté en mayúsculas, que no se repita y que la capacidad esté entre 1 y el máximo de cajones. Si algo falla, avisa qué es y dónde corregirlo; si todo está bien, deja que el programa siga.
 
 ## 3. Entradas y salidas
 
