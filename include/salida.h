@@ -54,6 +54,8 @@ Cajon* registrarSalida(
     cajon->ocupado = false;
 
     std::cout << "Salida registrada." << std::endl;
+    std::cout << "Lote liberado: "
+          << aMayusculas(codigo) << std::endl;
 
     return cajon;
 }
