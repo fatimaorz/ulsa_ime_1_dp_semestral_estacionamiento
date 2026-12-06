@@ -30,7 +30,24 @@ el encabezado con los numeros de cajon, una fila por tipo y la leyenda.]
 Tu receta en pseudocódigo, escrita antes de programar.
 
 ```
-[Inserta aquí tu respuesta]
+[mostrarEncabezado():
+    imprimir "--- MAPA DEL ESTACIONAMIENTO ---"
+    imprimir "TIPO" alineado a la izquierda en 12 espacios
+    PARA col desde 0 hasta MAX_CAJONES - 1:
+        imprimir col + 1 alineado a la derecha en 3 espacios
+    saltar linea
+
+mostrarMapa(est):
+    mostrarEncabezado()
+    PARA fila desde 0 hasta NUM_TIPOS - 1:
+        imprimir el nombre del tipo de esa fila en 12 espacios
+        PARA col desde 0 hasta MAX_CAJONES - 1:
+            simbolo <- '.'
+            SI col >= capacidad del tipo:  simbolo <- '-'
+            SI NO, SI el cajon [fila][col] esta ocupado:  simbolo <- 'X'
+            imprimir simbolo en 3 espacios
+        saltar linea
+    imprimir la leyenda]
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
