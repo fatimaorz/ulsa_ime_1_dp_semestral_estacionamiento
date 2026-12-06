@@ -122,67 +122,17 @@ No tuvimos que tocar ningún módulo porque el programa está generalizado: los 
 **Pruebas de la característica.** El equipo 1 copia aquí la salida de sus dos pruebas con un catálogo inválido. Los demás equipos copian la salida de una corrida donde se vea su característica.
 
 ```
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-Opcion: 1
-Tipo de vehiculo: SUV
-Entrada registrada. Lote asignado: SUV-01
+Prueba 1: nombre repetido (MOTO cambiado a {"SUV", 2})
 
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-Opcion: 1
-Tipo de vehiculo: MOTO 
-Entrada registrada. Lote asignado: MOTO-01
+ERROR EN EL CATALOGO: el tipo SUV esta repetido.
+El programa no puede iniciar. Corrija el catalogo en estacionamiento.h.
 
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-Opcion: 1 
-Tipo de vehiculo: MOTO
-Entrada registrada. Lote asignado: MOTO-02
+Prueba 2: capacidad fuera de rango (MOTO cambiado a {"MOTO", 5})
 
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-Opcion: 1
-Tipo de vehiculo: MOTO
-Zona llena. Entrada rechazada.
+ERROR EN EL CATALOGO: la capacidad de MOTO debe estar entre 1 y 3.
+El programa no puede iniciar. Corrija el catalogo en estacionamiento.h.
 
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-Opcion: 3
---- MAPA DEL ESTACIONAMIENTO ---
-TIPO          1  2  3
-SUV           X  .  -
-SEDAN         .  .  -
-COMPACTO      .  .  .
-MOTO          X  X  -
-
-X: ocupado   .: libre   -: no existe
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-Opcion: 2
-Ingrese el codigo del lote para registrar la salida: SUV-01
-Salida registrada.
-Lote liberado: SUV-01
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-Opcion: 4
-Hasta luego.
+Despues de las pruebas el catalogo se regreso a {"MOTO", 2}.
 ```
 
 ## 8. Corrida del escenario
