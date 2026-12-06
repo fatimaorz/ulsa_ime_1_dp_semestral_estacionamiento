@@ -26,28 +26,28 @@ Produce dos cosas. Imprime un mensaje de ERROR EN EL CATALOGO por cada problema 
 Tu receta en pseudocódigo, escrita antes de programar.
 
 ```
-FUNCION validarCatalogo recibe tipos y cantidad
+INICIO validarCatalogo (recibe el catálogo de tipos y la cantidad de tipos)
+
     errores = 0
 
-  PARA i DESDE 0 HASTA cantidad - 1
-        SI el nombre del tipo i está vacío ENTONCES
-            imprimir "ERROR EN EL CATALOGO: hay un tipo con nombre vacio."
+    PARA cada tipo del catálogo HACER
+
+        SI el nombre del tipo está vacío ENTONCES
+            mostrar mensaje: hay un tipo con nombre vacío
             errores = errores + 1
         FIN SI
 
-        PARA k DESDE 0 MIENTRAS el caracter k del nombre no sea fin de cadena
-            SI el caracter k no es letra mayúscula ENTONCES
-                imprimir "ERROR EN EL CATALOGO: el nombre", nombre del tipo i,
-                         "solo debe tener letras mayusculas."
+        PARA cada letra del nombre HACER
+            SI la letra no es mayúscula ENTONCES
+                mostrar mensaje: el nombre solo debe tener letras mayúsculas
                 errores = errores + 1
-                salir de este ciclo
+                terminar la revisión de este nombre
             FIN SI
         FIN PARA
 
-        PARA j DESDE i + 1 HASTA cantidad - 1
-            SI nombre del tipo i es igual al nombre del tipo j ENTONCES
-                imprimir "ERROR EN EL CATALOGO: el tipo", nombre del tipo i,
-                         "esta repetido."
+        PARA cada tipo que va después del actual HACER
+            SI tiene el mismo nombre que el actual ENTONCES
+                mostrar mensaje: el tipo está repetido
                 errores = errores + 1
             FIN SI
         FIN PARA
