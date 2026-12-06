@@ -59,7 +59,6 @@ Cajon* registrarSalida(
 }
 
 
-
 // ---------- Conexion con la caracteristica unica ----------
 //
 // Algunas caracteristicas necesitan actuar justo despues de una salida
