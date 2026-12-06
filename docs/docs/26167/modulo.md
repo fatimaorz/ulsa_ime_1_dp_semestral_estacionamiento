@@ -40,7 +40,7 @@ Devuelve nullptr cuando no se puede registrar la salida.
 Tu receta en pseudocódigo, escrita antes de programar.
 
 ```
-[solicitarCodigoSalida:
+solicitarCodigoSalida:
     codigo <- leerCadena("Ingrese el codigo del lote")
     DEVOLVER codigo
 
@@ -59,7 +59,7 @@ registrarSalida(est, codigo):
 
     mostrar "Salida registrada"
 
-    DEVOLVER cajon]
+    DEVOLVER cajon
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
