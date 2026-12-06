@@ -94,7 +94,10 @@ Convenciones acordadas:
 - La fila de un tipo se obtiene restando apuntadores: `fila = tipo - est.tipos`.
 - La columna de un cajón se obtiene con `columna = cajon - est.cajones[fila]`.
 - Un lote existe solo si su número está entre 1 y la capacidad de su tipo, no entre 1 y `MAX_CAJONES`.
+**Correcciones y ajustes de integración:**
 
+- En `caracteristica.h`, se corrigió el uso de funciones de C para comparar cadenas, sustituyendo `strlen()` por `.empty()` y `strcmp()` por `==`, debido a que el campo `nombre` de `TipoVehiculo` utiliza `std::string`.
+- En `main.cpp`, se conectó la función `solicitarCodigoSalida()` para que la solicitud del código de lote se realice desde el módulo 3.
 
 ## 7. Característica única
 
