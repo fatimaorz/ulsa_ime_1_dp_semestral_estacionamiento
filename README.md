@@ -63,7 +63,7 @@ Tipos de Vehiculos: nombre, capacidad, buscarTipo, mostrarTipo, inicializarCatal
 
 **Cajon** (módulos 2, 3 y 5): representa un lugar de la matriz.
 - Datos: `ocupado`.
-- - Operaciones: `buscarCajonLibre` (primer cajón libre de una zona), `registrarEntrada` (lo ocupa a través de un apuntador) y `registrarSalida` (libera el cajón mediante el apuntador obtenido con `codigoACajon`).
+- - - Operaciones: `buscarCajonLibre` (primer cajón libre de una zona), `registrarEntrada` (lo ocupa a través de un apuntador) y `registrarSalida` (libera el cajón mediante el apuntador obtenido con `codigoACajon`).
 - Por qué: se maneja por apuntador para modificar el cajón real de la matriz y no una copia. El código del lote no se guarda en el cajón: se arma con `armarCodigo` a partir de su fila y su columna.
 
 **Estacionamiento** (todos los módulos): agrupa todos los datos del programa.
