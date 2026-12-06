@@ -58,6 +58,11 @@ FUNCION validarCatalogo recibe tipos y cantidad
             errores = errores + 1
         FIN SI
     FIN PARA
+
+      SI errores > 0 ENTONCES
+        imprimir "El programa no puede iniciar. Corrija el catalogo en estacionamiento.h."
+        REGRESAR falso
+    FIN SI
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
