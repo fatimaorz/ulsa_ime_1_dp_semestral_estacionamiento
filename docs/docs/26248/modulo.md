@@ -17,7 +17,7 @@ Le sirve al usuario porque evita que el simulador corra con datos malos y truene
 
 ¿Qué recibe tu módulo (parámetros y datos del teclado) y qué produce (lo que imprime o devuelve)?
 
-[Inserta aquí tu respuesta]
+Mi módulo recibe dos parámetros: tipos, que es el arreglo con el catálogo de tipos de vehículo, cada uno con su nombre y su capacidad, y cantidad, que dice cuántos tipos hay. No pide nada por teclado, porque los datos ya vienen definidos desde estacionamiento.h
 
 ## 4. Receta
 
