@@ -64,7 +64,9 @@ registrarSalida(est, codigo):
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
 
-[Inserta aquí tu respuesta]
+[Sí, realicé pruebas para comprobar el funcionamiento del módulo, verifiqué que se pudiera liberar un cajón ocupado, que se rechazaran códigos inválidos y que no se permitiera registrar dos veces la salida del mismo vehículo.
+
+Durante la integración también realicé ajustes para conectar la solicitud del código desde main.cpp mediante solicitarCodigoSalida(), además, comprobé que los cajones liberados aparecieran correctamente en el mapa del estacionamiento.]
 
 ## 5. Reflexión del semestre
 
