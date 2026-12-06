@@ -63,6 +63,9 @@ FUNCION validarCatalogo recibe tipos y cantidad
         imprimir "El programa no puede iniciar. Corrija el catalogo en estacionamiento.h."
         REGRESAR falso
     FIN SI
+
+     REGRESAR verdadero
+FIN FUNCION
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
