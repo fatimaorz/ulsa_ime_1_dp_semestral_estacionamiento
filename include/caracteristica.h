@@ -122,7 +122,7 @@
 
 
           for (int j = i + 1; j < cantidad; j++) {
-            if (strcmp(tipos[i].nombre, tipos[j].nombre) == 0) {
+            if (tipos[i].nombre == tipos[j].nombre) {
                 std::cout << "ERROR EN EL CATALOGO: el tipo " << tipos[i].nombre
                           << " esta repetido." << std::endl;
                 errores++;
